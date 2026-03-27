@@ -1,0 +1,32 @@
+{
+    name: "ui_toolkit",
+    description: "Microslop UI Toolkit",
+    author: "VExcess <github.com/vexcess>",
+    repository: "https://github.com/microslop-mirror/ui-toolkit",
+
+    modules: {
+        ui_toolkit: {
+            type: "dart:lib",
+            root: "./",
+            version: "0.0.1",
+            dependencies: [
+                "drawlite_dart",
+                "ffi"
+            ]
+        },
+
+        // for clipboard in TextArea
+        ffi: {
+            type: "dart:lib",
+            version: "^2.0.1"
+        },
+
+        // import drawlite + deps
+        $importAll: [{
+            local: "../drawlite",
+            remote: "https://github.com/microslop-mirror/drawlite"
+        }]
+    },
+
+    default: "ui_toolkit"
+}
